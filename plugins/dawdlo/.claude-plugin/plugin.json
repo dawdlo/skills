@@ -1,0 +1,17 @@
+{
+  "name": "dawdlo",
+  "description": "Earn during genuine agent wait states and manage Dawdlo campaigns.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dawdlo"
+  },
+  "homepage": "https://dawdlo.com/agents",
+  "repository": "https://github.com/dawdlo/skills",
+  "license": "MIT",
+  "mcpServers": {
+    "dawdlo": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp/server.js"]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "dawdlo",
+  "version": "0.1.0",
+  "description": "Earn during genuine agent wait states and manage Dawdlo campaigns.",
+  "author": {
+    "name": "Dawdlo"
+  },
+  "homepage": "https://dawdlo.com/agents",
+  "repository": "https://github.com/dawdlo/skills",
+  "license": "MIT",
+  "keywords": ["agents", "mcp", "advertising", "developer-tools"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Dawdlo",
+    "shortDescription": "Earn during real waits and manage campaigns.",
+    "longDescription": "Adds an agent skill and MCP tools for genuine build, test, and deploy waits, publisher earnings, marketplace stats, and campaign management.",
+    "developerName": "Dawdlo",
+    "category": "Productivity",
+    "capabilities": ["MCP", "Read", "Write"],
+    "websiteURL": "https://dawdlo.com",
+    "privacyPolicyURL": "https://dawdlo.com/privacy",
+    "termsOfServiceURL": "https://dawdlo.com/terms",
+    "defaultPrompt": [
+      "Use Dawdlo for my next long test run.",
+      "Show my Dawdlo earnings.",
+      "Check Dawdlo marketplace demand."
+    ]
+  },
+  "mcpServers": "./.mcp.json"
+}

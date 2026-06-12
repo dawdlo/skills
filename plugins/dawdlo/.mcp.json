@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dawdlo": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/mcp/server.js"]
+    }
+  }
+}
